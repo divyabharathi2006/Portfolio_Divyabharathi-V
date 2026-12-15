@@ -1,3 +1,9 @@
+<!-- cinematic-vfx-2026:begin -->
+<p align="center">
+  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Divyabharathi V — INTERACTIVE PORTFOLIO  /  AGENT SWARM" />
+</p>
+<!-- cinematic-vfx-2026:end -->
+
 
 <div align="center">
 
