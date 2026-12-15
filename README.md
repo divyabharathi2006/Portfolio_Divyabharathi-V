@@ -1,7 +1,14 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Divyabharathi V — INTERACTIVE PORTFOLIO  /  AGENT SWARM" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## A portfolio in motion
+
+| 01 — Scan | 02 — Rebuild | 03 — Explore |
+| :--- | :--- | :--- |
+| Cursor agents inspect the layout | Wireframes and content assemble | The finished interactive experience is revealed |
+
+The artwork is a stylized storyboard of the existing animation, not a live screenshot.
+
 <!-- cinematic-vfx-2026:end -->
 
 
